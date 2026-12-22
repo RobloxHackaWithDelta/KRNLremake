@@ -1,4 +1,3 @@
---@ArceusMetadata:OnAmITwnMCUUXjByOwNfMHZAYwY3UBFqNCQBf3JHCgxfXkUaZ0BDRQcQPF1nCgl9QUYIQX9jSEB2GWcrJAQTKFpKERIkVhU3OyYyMDd9bQdTcmdqRQ5gbUNtRjJBBDE5NRFzMFdRHgADUgJpAFJSA1EXWncGAX1AEg9OcndWVjFGIDwAAVh+SUIBAWhMD3dgd3d5cTo6Vw0ncmlWFCl4WCcFJVsFKz8zVmtxAUscDEtSWzkHV0ILDRsbfwEPdkROCEBwY0oJ
 local Players = game:GetService("Players")
 local TweenService = game:GetService("TweenService")
 local TextService = game:GetService("TextService")
